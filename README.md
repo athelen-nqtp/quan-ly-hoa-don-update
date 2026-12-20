@@ -1,8 +1,8 @@
 # Quản lý hóa đơn: tải và sử dụng
 
-**[Tải bản mới nhất (3.4.0)](https://github.com/athelen-nqtp/quan-ly-hoa-don-update/releases/latest/download/QuanLyHoaDon-3.4.0.exe)**
+**[Tải bản mới nhất (3.4.1)](https://github.com/athelen-nqtp/quan-ly-hoa-don-update/releases/latest/download/QuanLyHoaDon-3.4.1.exe)**
 
-Bạn chỉ cần tải một file `QuanLyHoaDon-3.4.0.exe` rồi bấm đúp để mở. Không cần giải nén, không cần cài đặt.
+Bạn chỉ cần tải một file `QuanLyHoaDon-3.4.1.exe` rồi bấm đúp để mở. Không cần giải nén, không cần cài đặt.
 
 ## Khi tải về bị cảnh báo
 
@@ -18,16 +18,22 @@ App miễn phí, do cá nhân phát triển, và **chưa mua chữ ký số thư
 **Khi mở file lần đầu** (hiện "Windows protected your PC"):
 - Bấm **More info** (Thông tin thêm), rồi **Run anyway** (Vẫn chạy).
 
+**Khi Windows Security báo "Unauthorized changes blocked / Controlled folder access blocked …"**
+(máy bật tính năng chống mã độc tống tiền):
+- Nên để file app trong một thư mục riêng, ví dụ `D:\QuanLyHoaDon` hoặc `C:\QuanLyHoaDon`, không để trên Desktop hoặc trong Documents. Tạo lối tắt ra Desktop nếu cần.
+- Hoặc cho phép app: Windows Security › Virus & threat protection › Ransomware protection › **Allow an app through Controlled folder access** › **Add an allowed app** › **Recently blocked apps**, chọn QuanLyHoaDon.
+- Dữ liệu của app nằm trong AppData nên không bị ảnh hưởng.
+
 Mỗi máy chỉ phải làm vậy một lần cho mỗi file tải về. Bản cập nhật tải trong app không bị cảnh báo này.
 
 ## Muốn chắc chắn file an toàn
 - **Quét virus:** tải file lên https://www.virustotal.com, hơn 60 phần mềm diệt virus cùng kiểm tra.
 - **Kiểm tra file đúng của tác giả:** mở PowerShell trong thư mục chứa file và chạy:
   ```
-  Get-FileHash .\QuanLyHoaDon-3.4.0.exe
+  Get-FileHash .\QuanLyHoaDon-3.4.1.exe
   ```
   Kết quả phải trùng mã SHA-256 sau:
-  `a18e949c005ee0b16f5c7492285f3b8552aa8bf750c9e2bcc2646a8adf902e89`
+  `d735d1ee8d732e2b39a2f1f421c9b6c945338e64029e5e20618d95de93448f7d`
 - Trong app, trang **Giới thiệu và an toàn dữ liệu** ghi rõ app kết nối tới đâu và cách tự kiểm tra code.
 - Nếu phần mềm diệt virus chặn hoặc xóa file, hãy quét trên VirusTotal rồi báo tác giả qua trang **Liên hệ** trong app.
 
