@@ -1,1 +1,40 @@
-# quan-ly-hoa-don-update
+# Quản lý hóa đơn: tải và sử dụng
+
+**[Tải bản mới nhất (3.4.0)](https://github.com/athelen-nqtp/quan-ly-hoa-don-update/releases/latest/download/QuanLyHoaDon-3.4.0.exe)**
+
+Bạn chỉ cần tải một file `QuanLyHoaDon-3.4.0.exe` rồi bấm đúp để mở. Không cần giải nén, không cần cài đặt.
+
+## Khi tải về bị cảnh báo
+
+App miễn phí, do cá nhân phát triển, và **chưa mua chữ ký số thương mại**. Vì vậy Windows và trình duyệt ghi "Publisher: Unknown" và cảnh báo file "không phổ biến". Đây là cảnh báo chung cho mọi phần mềm chưa ký số, **không phải phát hiện virus**.
+
+**Trên Edge** (hiện "Make sure you trust … before you open it"):
+1. Bấm mũi tên **⌄** cạnh nút Delete, chọn **Keep** (Giữ lại).
+2. Nếu Edge hỏi thêm, bấm **Show more** rồi **Keep anyway**.
+
+**Trên Chrome** (hiện "file không thường được tải xuống"):
+- Mở danh sách tải xuống, bấm vào file, chọn **Giữ lại** (Keep).
+
+**Khi mở file lần đầu** (hiện "Windows protected your PC"):
+- Bấm **More info** (Thông tin thêm), rồi **Run anyway** (Vẫn chạy).
+
+Mỗi máy chỉ phải làm vậy một lần cho mỗi file tải về. Bản cập nhật tải trong app không bị cảnh báo này.
+
+## Muốn chắc chắn file an toàn
+- **Quét virus:** tải file lên https://www.virustotal.com, hơn 60 phần mềm diệt virus cùng kiểm tra.
+- **Kiểm tra file đúng của tác giả:** mở PowerShell trong thư mục chứa file và chạy:
+  ```
+  Get-FileHash .\QuanLyHoaDon-3.4.0.exe
+  ```
+  Kết quả phải trùng mã SHA-256 sau:
+  `a18e949c005ee0b16f5c7492285f3b8552aa8bf750c9e2bcc2646a8adf902e89`
+- Trong app, trang **Giới thiệu và an toàn dữ liệu** ghi rõ app kết nối tới đâu và cách tự kiểm tra code.
+- Nếu phần mềm diệt virus chặn hoặc xóa file, hãy quét trên VirusTotal rồi báo tác giả qua trang **Liên hệ** trong app.
+
+## Sử dụng
+- **Mở app:** bấm đúp file exe. Màn hình chờ hiện vài giây trong lúc app tự giải nén, lần đầu có thể lâu hơn. Nên để file ở chỗ cố định, ví dụ Desktop hoặc `D:\QuanLyHoaDon`.
+- **Dữ liệu:** hóa đơn, tờ khai, tài khoản và cài đặt nằm trên máy bạn, trong `%APPDATA%\quan-ly-hoa-don-local`. Xóa file exe hay tải file mới không làm mất dữ liệu. Mật khẩu cổng thuế được Windows mã hóa.
+- **Cập nhật:** khi có bản mới, app báo "Có bản mới" ở góc dưới thanh bên. Bấm **Tải và cài**, app tự mở lại bằng bản mới. Có nút quay về bản trước nếu cần.
+- **Cần hỗ trợ:** vào **Liên hệ & góp ý** trong app. Tin nhắn tới thẳng tác giả.
+
+App do cá nhân phát triển, không phải sản phẩm của cơ quan thuế.
