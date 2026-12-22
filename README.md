@@ -1,8 +1,8 @@
 # Quản lý hóa đơn: tải và sử dụng
 
-**[Tải bản mới nhất (3.5.1)](https://github.com/athelen-nqtp/quan-ly-hoa-don-update/releases/latest/download/QuanLyHoaDon-3.5.1.exe)**
+**[Tải bản mới nhất (3.5.2)](https://github.com/athelen-nqtp/quan-ly-hoa-don-update/releases/latest/download/QuanLyHoaDon-3.5.2.exe)**
 
-Bạn chỉ cần tải một file `QuanLyHoaDon-3.5.1.exe` rồi bấm đúp để mở. Không cần giải nén, không cần cài đặt.
+Bạn chỉ cần tải một file `QuanLyHoaDon-3.5.2.exe` rồi bấm đúp để mở. Không cần giải nén, không cần cài đặt.
 
 ## Khi tải về bị cảnh báo
 
@@ -30,10 +30,10 @@ Mỗi máy chỉ phải làm vậy một lần cho mỗi file tải về. Bản 
 - **Quét virus:** tải file lên https://www.virustotal.com, hơn 60 phần mềm diệt virus cùng kiểm tra.
 - **Kiểm tra file đúng của tác giả:** mở PowerShell trong thư mục chứa file và chạy:
   ```
-  Get-FileHash .\QuanLyHoaDon-3.5.1.exe
+  Get-FileHash .\QuanLyHoaDon-3.5.2.exe
   ```
   Kết quả phải trùng mã SHA-256 sau:
-  `915b156f203d7ea980849b1386df089813b68afb165c592d97718e813a53bf67`
+  `02904c55e886a2543ad96eae5d0a9c8849498340c5618cd284a9171d2ebd3158`
 - Trong app, trang **Giới thiệu và an toàn dữ liệu** ghi rõ app kết nối tới đâu và cách tự kiểm tra code.
 - Nếu phần mềm diệt virus chặn hoặc xóa file, hãy quét trên VirusTotal rồi báo tác giả qua trang **Liên hệ** trong app.
 
