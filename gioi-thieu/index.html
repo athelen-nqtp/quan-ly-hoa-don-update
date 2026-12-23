@@ -384,6 +384,46 @@ a.dl{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;borde
   </div>
 </section>
 
+<!-- ===== In PDF hàng loạt tờ khai, giấy nộp tiền từ XML ===== -->
+<style>
+#s-in{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:center}
+.inw{padding:18px 20px;display:grid;gap:8px;align-content:start}
+.inw h3{margin:0;font-size:19px}
+.inbar{display:flex;gap:8px;align-items:center;font-size:13.5px;color:var(--mute)}
+.inbar .f{border:1px solid var(--line);border-radius:6px;padding:4px 10px;color:var(--ink)}
+.inrow{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;font-size:14px;border-bottom:1px solid var(--line);padding:6px 2px}
+.itag{font-size:11px;font-weight:800;border-radius:4px;padding:2px 6px;color:var(--on)}
+.itag.ixm{background:var(--mute)}
+.itag.ipd{background:var(--red);opacity:0;transition:opacity .4s}
+.inw.xong .itag.ipd{opacity:1}
+.inw .inrow:nth-of-type(2) .itag.ipd{transition-delay:.1s}.inw .inrow:nth-of-type(3) .itag.ipd{transition-delay:.3s}.inw .inrow:nth-of-type(4) .itag.ipd{transition-delay:.5s}.inw .inrow:nth-of-type(5) .itag.ipd{transition-delay:.7s}.inw .inrow:nth-of-type(6) .itag.ipd{transition-delay:.9s}.inw .inrow:nth-of-type(7) .itag.ipd{transition-delay:1.1s}
+.inbtn{justify-self:start}
+.inok{background:var(--teal2);border-radius:10px;padding:10px 14px;font-size:14.5px}
+.inok b{display:block}
+</style>
+<section class="scene" id="s-in" data-ch="In PDF hàng loạt" data-dur="15000">
+  <div>
+    <h2>In PDF hàng loạt tờ khai, giấy nộp tiền</h2>
+    <p class="lead">Tờ khai, thông báo và giấy nộp tiền đã đồng bộ về máy đều có file XML. Bấm một nút, app dựng PDF cho cả kỳ để xem, in hay gửi, không phải mở từng file.</p>
+    <div class="khpath">
+      <div class="rv" data-t="1200"><i>1</i><div><b>Lọc kỳ, loại tờ khai, loại thuế</b><span>Danh sách hiện đúng những hồ sơ bạn cần.</span></div></div>
+      <div class="rv" data-t="3000"><i>2</i><div><b>Bấm Xuất PDF hàng loạt</b><span>App đọc ngay file XML trên máy, không cần đăng nhập lại hay mạng Việt Nam.</span></div></div>
+      <div class="rv" data-t="4800"><i>3</i><div><b>PDF nằm cạnh XML của từng hồ sơ</b><span>Tờ khai theo mẫu in iTax Viewer của Cục Thuế (máy có cài iTax; chưa cài thì có bản xem dự phòng). Giấy nộp tiền theo mẫu iTax, đủ chữ ký và giờ ký của doanh nghiệp, Cục Thuế, ngân hàng.</span></div></div>
+    </div>
+  </div>
+  <div class="win inw rv" id="inw" data-t="400" aria-label="Mô phỏng: xuất PDF hàng loạt tờ khai">
+    <h3>Tờ khai thuế</h3>
+    <div class="inbar"><span class="f">Quý 4/2026</span><span class="f">Loại: tất cả</span><span>5 hồ sơ</span></div>
+    <div class="inrow"><span>01/GTGT tháng 10/2026</span><span class="itag ixm">XML</span><span class="itag ipd">PDF</span></div>
+    <div class="inrow"><span>Thông báo chấp nhận 01/GTGT T10</span><span class="itag ixm">XML</span><span class="itag ipd">PDF</span></div>
+    <div class="inrow"><span>01/GTGT tháng 11/2026</span><span class="itag ixm">XML</span><span class="itag ipd">PDF</span></div>
+    <div class="inrow"><span>Thông báo chấp nhận 01/GTGT T11</span><span class="itag ixm">XML</span><span class="itag ipd">PDF</span></div>
+    <div class="inrow"><span>Giấy nộp tiền 01/GTGT T11</span><span class="itag ixm">XML</span><span class="itag ipd">PDF</span></div>
+    <span class="btn p inbtn rv" data-t="3000">Xuất PDF hàng loạt</span>
+    <div class="inok rv" data-t="6200"><b>Đã xuất 5/5 PDF</b>Mỗi file PDF lưu ngay cạnh file XML trong thư mục của hồ sơ. Dữ liệu ví dụ.</div>
+  </div>
+</section>
+
 <!-- ===== Thế mạnh ===== -->
 <style>
 #s-tm{grid-template-rows:auto 1fr;gap:22px}
@@ -627,8 +667,8 @@ const STR = [["Bốn loại dữ liệu từ ba cổng thuế, một chỗ", "H�
   ["Đối chiếu tờ khai với tiền đã nộp", "5 bước, chỉ tính giấy nộp tiền đã nộp thành công và có số chứng từ."],
   ["Phân tích nghĩa vụ thuế dễ hiểu", "Còn nợ bao nhiêu, khoản nào quá hạn, nộp thừa có thể bù trừ. Quy tắc cố định, không AI."],
   ["Chống khóa tài khoản thuế", "Đếm ngược hạn mật khẩu, còn 7 ngày thì bắt đổi; cổng báo sai mật khẩu một lần là dừng, không gửi lại."],
-  ["Chạy bền khi khóa máy, rớt mạng", "Khóa máy đi ra ngoài vẫn chạy tiếp; mất mạng thì chờ, có mạng lại thì làm tiếp."],
-  ["Lịch tự đồng bộ cho từng công ty", "Đặt giờ một lần, app tự tải khi đang mở hoặc nằm dưới khay."],
+  ["In PDF hàng loạt từ XML", "Tờ khai, thông báo, giấy nộp tiền đã đồng bộ: một nút ra PDF mẫu iTax cho cả kỳ, lưu cạnh XML."],
+  ["Tự đồng bộ theo lịch, chạy bền", "Đặt giờ cho từng công ty; khóa máy, rớt mạng vẫn chạy tiếp khi có mạng lại."],
   ["Soát lỗi trước khi kê khai", "Người mua sai thông tin, người bán rủi ro, lệch thuế, thiếu hóa đơn, lệch sổ kế toán."],
   ["Xuất Excel ở mọi trang", "Bảng kê, đối chiếu, nghĩa vụ thuế đúng mẫu Cục Thuế, file nhập MISA."],
   ["Không cài đặt, tự cập nhật an toàn", "Tải một file zip, giải nén là chạy. Có bản mới là app báo cập nhật ngay; bản mới có chữ ký số của tác giả."],
@@ -686,10 +726,11 @@ const show = (i) => {
   const s = scenes[at];
   $("#wn").textContent = s.dataset.ch; $("#wc").textContent = "Cảnh " + (at + 1) + " / " + scenes.length + " · cả bài khoảng " + Math.round(total / 60000) + " phút";
   s.querySelectorAll(".rv,.c,.st").forEach((e) => e.classList.remove("in"));
-  if (!playing) { s.querySelectorAll(".rv,.c,.st").forEach((e) => e.classList.add("in")); if (s.classList.contains("tab")) resetTab(s); bars[at].style.width = "100%"; return; }
+  if (!playing) { s.querySelectorAll(".rv,.c,.st").forEach((e) => e.classList.add("in")); if (s.id === "s-in") $("#inw").classList.add("xong"); if (s.classList.contains("tab")) resetTab(s); bars[at].style.width = "100%"; return; }
   s.querySelectorAll(".rv").forEach((e) => later(() => e.classList.add("in"), +e.dataset.t || 0));
   if (s.id === "s-mo") s.querySelectorAll(".c").forEach((e, j) => later(() => e.classList.add("in"), 600 + j * 45));
   if (s.id === "s-bd") s.querySelectorAll(".st").forEach((e) => later(() => e.classList.add("in"), +e.dataset.t + 300));
+  if (s.id === "s-in") { $("#inw").classList.remove("xong"); later(() => $("#inw").classList.add("xong"), 4300); }
   if (s.classList.contains("tab")) { resetTab(s); TABS[s.dataset.key].list.forEach((_, j) => later(() => point(s, j), 2000 + j * 2600)); }
   const dur = +s.dataset.dur; t0 = performance.now();
   const tick = (t) => { const k = Math.min(1, (t - t0) / dur); bars[at].style.width = k * 100 + "%"; if (k < 1) raf = requestAnimationFrame(tick); else show(at + 1); };
