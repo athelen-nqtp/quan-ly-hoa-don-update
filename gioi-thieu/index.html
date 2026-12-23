@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Giới thiệu Quản lý hóa đơn</title>
-<meta name="claude:search" content="Trang giới thiệu app Quản lý hóa đơn, trình chiếu tự chạy như PowerPoint gói trong một màn hình, không cuộn, có nút mở trang tải app. Mỗi cảnh dựng lại một trang của app, con trỏ tự bấm từng nút kèm chú thích; có hướng dẫn tải, bắt đầu, thế mạnh, an toàn dữ liệu và câu hỏi thường gặp. Có mục lục, nút phát/dừng và phím mũi tên.">
+<meta name="claude:search" content="Trang giới thiệu app Quản lý hóa đơn, trình chiếu tự chạy như PowerPoint gói trong một màn hình, không cuộn, có nút mở trang tải app. Mỗi cảnh dựng lại một trang của app, con trỏ tự bấm từng nút kèm chú thích; có hướng dẫn tải, kích hoạt miễn phí, bắt đầu, thế mạnh, an toàn dữ liệu và câu hỏi thường gặp. Có mục lục, nút phát/dừng và phím mũi tên.">
 <meta name="description" content="App miễn phí cho kế toán: tải hóa đơn điện tử, tờ khai, giấy nộp tiền, nghĩa vụ thuế của nhiều doanh nghiệp về máy, tự kiểm tra và đối chiếu. Xem trình chiếu từng trang, từng nút.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Quản lý hóa đơn: app miễn phí cho kế toán">
@@ -129,24 +129,61 @@ a.phu{margin-left:14px;color:var(--mute);font-size:14px}
 a.dl{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:22px;background:var(--teal);color:var(--on);font-weight:700;text-decoration:none;flex:none;margin-left:auto}
 </style>
 <section class="scene" id="s-tai" data-ch="Tải về" data-dur="14000">
-  <div><h2>Tải một file, bấm đúp là chạy</h2><p class="lead">Không cài đặt. Bấm Tải xuống là có file; các bản sau app tự tải và cài ngay trong ứng dụng.</p></div>
+  <div><h2>Tải file zip, giải nén, bấm đúp là chạy</h2><p class="lead">Không cài đặt. Chỉ có một cách tải: file zip. Các bản sau app tự tải và cài ngay trong ứng dụng.</p></div>
   <div class="two">
     <div class="card rv" data-t="600">
-      <h4>Cách thường: tải file exe</h4>
-      <a class="file tai-file" data-tai="exe" href="https://quanlyhoadon.alethen.com/tai/exe"><svg width="32" height="32" viewBox="0 0 32 32"><rect x="5" y="3" width="22" height="26" rx="3" fill="var(--teal)"/><path d="M10 12h12M10 17h12M10 22h7" stroke="var(--on)" stroke-width="2"/></svg>QuanLyHoaDon-3.x.x.exe<span class="tx">Tải xuống</span></a>
-      <p>Bấm đúp để mở. Lần đầu Windows có thể cảnh báo vì app chưa mua chữ ký số thương mại, không phải vì có virus.</p>
-      <div class="wa2"><b>Windows protected your PC</b><span class="m">Bấm More info, rồi Run anyway.</span></div>
-      <div class="wa2"><b>Edge hoặc Chrome chặn tải</b><span class="m">Mở danh sách tải xuống, chọn Keep (Giữ lại).</span></div>
+      <h4>Ba bước</h4>
+      <a class="file tai-file" data-tai="zip" href="https://quanlyhoadon.alethen.com/tai/zip"><svg width="32" height="32" viewBox="0 0 32 32"><rect x="5" y="3" width="22" height="26" rx="3" fill="var(--sun)"/><path d="M16 3v20" stroke="var(--ink)" stroke-width="2" stroke-dasharray="2 2"/></svg>QuanLyHoaDon-3.x.x.zip<span class="tx">Tải xuống</span></a>
+      <div class="arrow">giải nén: chuột phải file zip › Extract All</div>
+      <div class="file"><svg width="32" height="32" viewBox="0 0 32 32"><rect x="5" y="3" width="22" height="26" rx="3" fill="var(--teal)"/><path d="M10 12h12M10 17h12M10 22h7" stroke="var(--on)" stroke-width="2"/></svg>QuanLyHoaDon-3.x.x.exe</div>
+      <p>Bấm đúp file exe vừa giải nén để mở. Nên để cả thư mục ở chỗ riêng, ví dụ <b>D:\QuanLyHoaDon</b>, không để trên Desktop.</p>
     </div>
     <div class="card rv" data-t="3500">
-      <h4>Máy chặn tải file exe: tải file zip</h4>
-      <a class="file tai-file" data-tai="zip" href="https://quanlyhoadon.alethen.com/tai/zip"><svg width="32" height="32" viewBox="0 0 32 32"><rect x="5" y="3" width="22" height="26" rx="3" fill="var(--sun)"/><path d="M16 3v20" stroke="var(--ink)" stroke-width="2" stroke-dasharray="2 2"/></svg>QuanLyHoaDon-3.x.x.zip<span class="tx">Tải xuống</span></a>
-      <div class="arrow">giải nén: chuột phải › Extract All</div>
-      <div class="file"><svg width="32" height="32" viewBox="0 0 32 32"><rect x="5" y="3" width="22" height="26" rx="3" fill="var(--teal)"/><path d="M10 12h12M10 17h12M10 22h7" stroke="var(--on)" stroke-width="2"/></svg>QuanLyHoaDon-3.x.x.exe</div>
-      <p>Lấy file exe ra rồi dùng như bình thường. Nên để trong thư mục riêng, ví dụ <b>D:\QuanLyHoaDon</b>, không để trên Desktop.</p>
+      <h4>Nếu Windows hoặc trình duyệt hỏi</h4>
+      <p>Lần đầu Windows có thể cảnh báo vì app chưa mua chữ ký số thương mại, không phải vì có virus.</p>
+      <div class="wa2"><b>Edge hoặc Chrome chặn tải</b><span class="m">Mở danh sách tải xuống, chọn Keep (Giữ lại).</span></div>
+      <div class="wa2"><b>Windows protected your PC</b><span class="m">Bấm More info, rồi Run anyway.</span></div>
+      <div class="wa2"><b>Đừng chạy exe ngay trong file zip</b><span class="m">Giải nén trước rồi mới bấm đúp, để app lưu được dữ liệu và tự cập nhật.</span></div>
     </div>
   </div>
-  <div class="free rv" data-t="7000"><strong>Miễn phí</strong><span>Dùng đủ mọi chức năng. Ai muốn ủng hộ tác giả thì có nút Ủng hộ trong app, chuyển khoản qua VietQR, tự chọn số tiền.</span><a class="dl" data-tai="ca" href="https://quanlyhoadon.alethen.com/tai/exe">Tải xuống</a></div>
+  <div class="free rv" data-t="7000"><strong>Miễn phí</strong><span>Dùng đủ mọi chức năng. <b>Ai bán app này là lừa đảo.</b> Muốn ủng hộ tác giả thì có nút Ủng hộ trong app, hoàn toàn tự nguyện.</span><a class="dl" data-tai="zip" href="https://quanlyhoadon.alethen.com/tai/zip">Tải file zip</a></div>
+</section>
+
+
+<!-- ===== Kích hoạt miễn phí ===== -->
+<style>
+#s-kh{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:center}
+.khw{padding:20px 22px;display:grid;gap:12px}
+.khw h3{margin:0;font-size:22px}
+.khfree{background:var(--red);color:#fff;border-radius:10px;padding:10px 14px;font-size:15px}
+.khq{font-weight:700;font-size:15px}
+.khans{display:flex;gap:10px}
+.khans span{border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px}
+.khans span.on{border-color:var(--teal);background:var(--teal2);font-weight:600}
+.khpath{display:grid;gap:10px;margin-top:20px}
+.khpath>div{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border-radius:12px;padding:12px 16px}
+.khpath b{display:block;font-size:17px}
+.khpath span{font-size:14.5px;color:var(--mute)}
+.khpath i{font-style:normal;flex:none;width:38px;height:38px;border-radius:10px;background:var(--teal2);color:var(--teal);display:grid;place-items:center;font-weight:800}
+</style>
+<section class="scene" id="s-kh" data-ch="Kích hoạt miễn phí" data-dur="14000">
+  <div>
+    <h2>Mở lần đầu: kích hoạt miễn phí, một cú bấm</h2>
+    <p class="lead">Mỗi máy kích hoạt một lần. Màn hình kích hoạt nói rõ app miễn phí, nên kẻ tải app về rồi bán lại không lừa được ai lâu.</p>
+    <div class="khpath">
+      <div class="rv" data-t="1200"><i>1</i><div><b>Tự động</b><span>Bấm Kích hoạt miễn phí, app gửi mã máy tới trang kích hoạt và vào app ngay.</span></div></div>
+      <div class="rv" data-t="3000"><i>2</i><div><b>Qua điện thoại</b><span>Mạng công ty chặn? Quét mã QR bằng điện thoại (4G), gõ mã 20 ký tự vào máy.</span></div></div>
+      <div class="rv" data-t="4800"><i>3</i><div><b>Nhờ tác giả</b><span>Không có điện thoại? Gửi yêu cầu, tác giả nhắn mã cho bạn.</span></div></div>
+    </div>
+  </div>
+  <div class="win khw rv" data-t="400" aria-label="Màn hình kích hoạt trong app">
+    <h3>Kích hoạt miễn phí</h3>
+    <div class="khfree">App Quản lý hóa đơn hoàn toàn <b>MIỄN PHÍ</b>. Ai thu tiền của bạn để có app này là lừa đảo, hãy báo tác giả.</div>
+    <div class="khq">Bạn có trả tiền cho ai để có app này không?</div>
+    <div class="khans"><span class="on">Không</span><span>Có, tôi đã trả tiền</span></div>
+    <span class="btn p" style="justify-self:start">Kích hoạt miễn phí</span>
+    <span style="font-size:13px;color:var(--mute)">Chọn "Có" thì app chỉ cách đòi lại tiền và có nút Báo tác giả. Đổi máy hay cài lại Windows thì kích hoạt lại, cũng miễn phí.</span>
+  </div>
 </section>
 
 <!-- ===== Bắt đầu ===== -->
@@ -166,7 +203,7 @@ a.dl{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;borde
 <section class="scene" id="s-bd" data-ch="Bắt đầu" data-dur="12000">
   <div><h2>Dùng được ngay sau 4 bước</h2><p class="lead">Mật khẩu chỉ nằm trên máy bạn, được Windows mã hóa. Mã xác nhận app tự đọc ngay trên máy.</p></div>
   <div class="steps">
-    <div class="st rv" data-t="600"><b>1</b><h4>Thêm doanh nghiệp</h4><p>Nhập mã số thuế, tên, địa chỉ. Thêm bao nhiêu công ty cũng được.</p>
+    <div class="st rv" data-t="600"><b>1</b><h4>Kích hoạt, thêm doanh nghiệp</h4><p>Bấm Kích hoạt miễn phí. Rồi nhập mã số thuế, tên, địa chỉ; thêm bao nhiêu công ty cũng được.</p>
       <div class="ui"><span class="f">MST 0311628816</span><span class="f">CÔNG TY A</span><span class="btn p" style="justify-self:start">Lưu doanh nghiệp</span></div></div>
     <div class="st rv" data-t="2800"><b>2</b><h4>Đăng nhập 3 cổng</h4><p>Hóa đơn điện tử, Dịch vụ công, Thuế điện tử. Thanh đáy báo cổng nào đã vào.</p>
       <div class="ui"><span class="ok">● hoadondientu đã đăng nhập</span><span class="ok">● dichvucong đã đăng nhập</span><span class="ok">● thuedientu đã đăng nhập</span></div></div>
@@ -306,8 +343,8 @@ a.dl{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;borde
 <section class="scene" id="s-at" data-ch="An toàn dữ liệu" data-dur="12000">
   <div>
     <h2>Dữ liệu của bạn ở lại máy bạn</h2>
-    <p class="lead">App chỉ kết nối tới cổng thuế chính thức và trang tra cứu của nhà cung cấp hóa đơn nằm trong danh sách cho phép. Không có máy chủ trung gian nào giữ dữ liệu.</p>
-    <div class="hosts rv" data-t="1500"><span>hoadondientu.gdt.gov.vn</span><span>dichvucong.gdt.gov.vn</span><span>thuedientu.gdt.gov.vn</span><span>trang tra cứu VNPT, Viettel, MISA…</span></div>
+    <p class="lead">App chỉ kết nối tới cổng thuế chính thức và trang tra cứu của nhà cung cấp hóa đơn nằm trong danh sách cho phép. Hóa đơn, tờ khai, mật khẩu không bao giờ gửi về cho tác giả; lúc kích hoạt chỉ gửi mã máy rút gọn và số bản app.</p>
+    <div class="hosts rv" data-t="1500"><span>hoadondientu.gdt.gov.vn</span><span>dichvucong.gdt.gov.vn</span><span>thuedientu.gdt.gov.vn</span><span>trang tra cứu VNPT, Viettel, MISA…</span><span>trang kích hoạt của tác giả (mã máy rút gọn, số bản app)</span></div>
   </div>
   <div class="shield" id="shield"></div>
 </section>
@@ -335,10 +372,10 @@ a.dl{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;borde
 .end i{font-style:normal;width:44px;height:44px;border-radius:12px;background:var(--teal2);color:var(--teal);display:grid;place-items:center;font-weight:800;flex:none}
 </style>
 <section class="scene" id="s-ket" data-ch="Bắt đầu dùng" data-dur="10000">
-  <div><h1>Miễn phí. Dùng ngay hôm nay.</h1><p class="lead">Thấy app có ích, bạn có thể ủng hộ tác giả bằng nút Ủng hộ trong app. Góp ý và báo lỗi gửi ở trang Liên hệ.</p><p style="margin-top:26px"><a class="dl" data-tai="ca" href="https://quanlyhoadon.alethen.com/tai/exe">Tải xuống</a> <a class="phu" data-tai="zip" href="https://quanlyhoadon.alethen.com/tai/zip">hoặc tải file zip</a></p></div>
+  <div><h1>Miễn phí. Dùng ngay hôm nay.</h1><p class="lead">Thấy app có ích, bạn có thể ủng hộ tác giả bằng nút Ủng hộ trong app. Góp ý và báo lỗi gửi ở trang Liên hệ.</p><p style="margin-top:26px"><a class="dl" data-tai="zip" href="https://quanlyhoadon.alethen.com/tai/zip">Tải file zip</a></p></div>
   <div class="end">
-    <div class="rv" data-t="800"><i>1</i><div><b>Tải file exe (hoặc zip) trên trang phát hành</b><span>Bản mới app tự báo và tự cài.</span></div></div>
-    <div class="rv" data-t="1600"><i>2</i><div><b>Thêm doanh nghiệp, đăng nhập 3 cổng</b><span>Nhớ tắt VPN khi đồng bộ.</span></div></div>
+    <div class="rv" data-t="800"><i>1</i><div><b>Tải file zip, giải nén, bấm đúp file exe</b><span>Bản mới app tự báo và tự cài.</span></div></div>
+    <div class="rv" data-t="1600"><i>2</i><div><b>Kích hoạt miễn phí, thêm doanh nghiệp, đăng nhập 3 cổng</b><span>Nhớ tắt VPN khi đồng bộ.</span></div></div>
     <div class="rv" data-t="2400"><i>3</i><div><b>Đồng bộ, rồi mở Tổng quan</b><span>App chỉ ra việc cần xử lý.</span></div></div>
   </div>
 </section>
@@ -373,6 +410,7 @@ a.dl{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;borde
 #taiHop .h{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:16px;max-width:520px;width:100%;padding:26px 28px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
 #taiHop h2{margin:0 0 10px;font-size:22px}
 #taiHop p{margin:8px 0;font-size:16px;line-height:1.55}
+#taiHop ol.buoc{margin:8px 0;padding-left:22px;font-size:16px;line-height:1.55}
 #taiHop .goi{background:var(--soft);border-left:4px solid var(--sun);padding:10px 14px;border-radius:8px}
 #taiHop .lai{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:14px}
 #taiHop .lai a{color:var(--teal)}
@@ -386,7 +424,7 @@ a.dl{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;borde
   <div id="where"><b id="wn"></b><span id="wc"></span></div>
   <div id="segs"></div>
   <button class="i" id="mk" aria-expanded="false">Mục lục</button>
-  <a class="dl" id="tai" data-tai="ca" href="https://quanlyhoadon.alethen.com/tai/exe">Tải app miễn phí</a>
+  <a class="dl" id="tai" data-tai="zip" href="https://quanlyhoadon.alethen.com/tai/zip">Tải app miễn phí</a>
 </div>
 </div></div>
 
@@ -496,7 +534,7 @@ const TABS = {
     cols: [], rows: [] },
   "ho-tro": { ch: "Cập nhật & hỗ trợ", t: "Cập nhật, Giới thiệu, Liên hệ", sub: "Nhóm Hỗ trợ cuối thanh bên",
     bars: [["Cập nhật app", [["Kiểm tra bản mới", "", "Kiểm tra bản mới", "Xem có bản mới không. App cũng tự kiểm tra khi mở.", ""], ["Tải và cài", "p", "Tải và cài", "Tải bản mới, kiểm tra chữ ký số rồi tự mở lại, khoảng nửa phút. Dữ liệu và tài khoản giữ nguyên.", "Đang có việc chạy thì app đợi việc xong mới cài."], ["Xem trang phát hành", "", "Xem trang phát hành", "Mở trang tải file và ghi chú thay đổi của từng bản.", ""], ["Quay về bản trước", "", "Quay về bản trước", "Bản mới có vấn đề thì quay lại bản dùng trước đó.", ""]]],
-      ["Giới thiệu và an toàn dữ liệu", [["Mở vị trí file code", "", "Mở vị trí file code", "Mở nơi chứa code app trên máy để tự kiểm tra app kết nối tới đâu.", ""], ["Ủng hộ tác giả", "", "Ủng hộ tác giả", "Mã VietQR tạo ngay trên máy, tự chọn số tiền và lời nhắn.", "Hoàn toàn tự nguyện."]]],
+      ["Giới thiệu và an toàn dữ liệu", [["Mở vị trí file code", "", "Mở vị trí file code", "Mở nơi chứa code app trên máy để tự kiểm tra app kết nối tới đâu.", ""], ["Ủng hộ tác giả", "", "Ủng hộ tác giả", "Mã VietQR tạo ngay trên máy, tự chọn số tiền và lời nhắn. Bấm Mình đã ủng hộ để tác giả biết.", "Hoàn toàn tự nguyện."]]],
       ["Liên hệ và góp ý", [["Xem trước nhật ký sẽ gửi", "", "Xem trước nhật ký", "Xem chính xác nội dung sẽ gửi trước khi bấm gửi.", ""], ["Gửi cho tác giả", "p", "Gửi cho tác giả", "Gửi góp ý, báo lỗi kèm nhật ký cho tác giả.", "Mất mạng thì tin được giữ lại và gửi khi có mạng."]]]],
     cols: [], rows: [] },
 };
@@ -524,8 +562,8 @@ const STR = [["Bốn loại dữ liệu từ ba cổng thuế, một chỗ", "H�
   ["Lịch tự đồng bộ cho từng công ty", "Đặt giờ một lần, app tự tải khi đang mở hoặc nằm dưới khay."],
   ["Soát lỗi trước khi kê khai", "Người mua sai thông tin, người bán rủi ro, lệch thuế, thiếu hóa đơn, lệch sổ kế toán."],
   ["Xuất Excel ở mọi trang", "Bảng kê, đối chiếu, nghĩa vụ thuế đúng mẫu Cục Thuế, file nhập MISA."],
-  ["Không cài đặt, tự cập nhật an toàn", "Một file exe. Bản mới có chữ ký số; có lỗi thì quay về bản trước."],
-  ["Miễn phí", "Đủ mọi chức năng. Ủng hộ tác giả là tự nguyện."]];
+  ["Không cài đặt, tự cập nhật an toàn", "Tải một file zip, giải nén là chạy. Bản mới có chữ ký số; có lỗi thì quay về bản trước."],
+  ["Miễn phí, ai bán là lừa đảo", "Đủ mọi chức năng. Kích hoạt miễn phí một cú bấm. Ủng hộ tác giả là tự nguyện."]];
 $("#str").innerHTML = STR.map(([a, b], i) => "<div class='rv' data-t='" + (400 + i * 600) + "'><b>" + a + "</b><span>" + b + "</span></div>").join("");
 const lock = '<svg width="26" height="26" viewBox="0 0 26 26"><rect x="5" y="11" width="16" height="12" rx="2" fill="var(--teal)"/><path d="M9 11V8a4 4 0 018 0v3" stroke="var(--teal)" stroke-width="2.4" fill="none"/></svg>';
 const SH = [["Mật khẩu mã hóa bằng Windows", "Lưu trên máy bằng DPAPI, chỉ tài khoản Windows của bạn mở được."],
@@ -534,12 +572,12 @@ const SH = [["Mật khẩu mã hóa bằng Windows", "Lưu trên máy bằng DPA
   ["Bản cập nhật có chữ ký số", "App kiểm tra chữ ký trước khi cài; file lạ bị từ chối."]];
 $("#shield").innerHTML = SH.map(([a, b], i) => "<div class='rv' data-t='" + (1000 + i * 900) + "'>" + lock + "<div><b>" + a + "</b><span>" + b + "</span></div></div>").join("");
 const FAQ = [["Đăng nhập hoặc đồng bộ bị lỗi, bị treo", "Tắt VPN rồi thử lại: app cần IP Việt Nam khi đồng bộ. Xem thanh đáy để biết cổng nào chưa đăng nhập."],
-  ["Máy công ty không cho tải file exe", "Tải file zip trên trang phát hành, giải nén, lấy file exe ra dùng."],
+  ["Tải về rồi mở thế nào?", "Bấm Tải file zip, chuột phải file zip › Extract All, rồi bấm đúp file exe trong thư mục vừa giải nén."],
   ["Windows báo Windows protected your PC", "Bấm More info rồi Run anyway. App chưa mua chữ ký số thương mại, không phải virus."],
   ["Mã xác nhận sai nhiều lần", "App dừng sau 6 lần để bảo vệ tài khoản. Đợi một lúc, bấm Lấy mã, gõ tay nếu cần."],
   ["Còn hóa đơn thiếu PDF gốc", "Kho & chứng từ › Xuất DS thiếu PDF gốc, rồi gửi file cho tác giả qua trang Liên hệ."],
-  ["Hóa đơn có trong danh sách mà mất file", "Kho & chứng từ › Tải lại hóa đơn thiếu file (cần đăng nhập hoadondientu)."],
-  ["Để dữ liệu trên OneDrive dùng chung", "Được, nhưng mỗi lúc chỉ một người đồng bộ cùng một doanh nghiệp."],
+  ["Tôi đã trả tiền mua app này", "App miễn phí, bạn đã bị lừa. Đòi lại tiền người bán, và chọn \"Có, tôi đã trả tiền\" ở màn hình kích hoạt để báo tác giả."],
+  ["Đổi máy, cài lại Windows, chép app sang máy khác", "App báo cần kích hoạt lại cho máy mới. Bấm kích hoạt, miễn phí, dữ liệu vẫn giữ nguyên."],
   ["Bản mới bị lỗi", "Cập nhật app › Quay về bản trước, rồi báo tác giả qua trang Liên hệ."]];
 $("#faq").innerHTML = FAQ.map(([a, b], i) => "<div class='rv' data-t='" + (400 + i * 700) + "'><b>" + a + "</b><span>" + b + "</span></div>").join("");
 
@@ -604,7 +642,7 @@ show(si > 0 ? si : 0);
 </script>
 <div id="taiHop" role="dialog" aria-modal="true" aria-labelledby="taiTieuDe"><div class="h"><h2 id="taiTieuDe">Đang tải</h2><div id="taiNoiDung"></div><button class="dong" id="taiDong" type="button">Đã hiểu</button></div></div>
 <script>
-// Nút tải: kiểm tra bản mới nhất rồi tải (cả exe và zip, hoặc một file). Lỗi thì báo, không chuyển trang.
+// Nút tải: kiểm tra bản mới nhất rồi tải file zip (chỉ một cách tải). Lỗi thì báo, không chuyển trang.
 {
   const KIEM = "https://quanlyhoadon.alethen.com/tai/kiem";
   const LOI = "Phần tải app đang được tác giả chỉnh sửa. Bạn vui lòng quay lại sau ít phút.";
@@ -627,19 +665,13 @@ show(si > 0 ? si : 0);
   document.addEventListener("click", async (e) => {
     const a = e.target.closest("a[data-tai]"); if (!a) return;
     e.preventDefault();
-    const loai = a.dataset.tai;
     mo("Đang chuẩn bị tải", "<p>Đang kiểm tra bản mới nhất…</p>");
     let k = null;
     try { const r = await fetch(KIEM, { cache: "no-store" }); k = await r.json(); } catch {}
     if (!k || !k.ok) { mo("Chưa tải được", "<p>" + LOI + "</p>"); return; }
     const exe = ten(k.tenExe), zip = ten(k.tenZip);
-    if (loai !== "zip") tai(k.exe);
-    if (loai !== "exe") setTimeout(() => tai(k.zip), loai === "ca" ? 1500 : 0);
-    const goi = "<p class=\"goi\">Không tải được hoặc không mở được file <b>.exe</b> (máy công ty hay chặn)? Mở file <b>" + zip + "</b>: chuột phải › <b>Extract All</b>, rồi bấm đúp file <b>" + exe + "</b> vừa giải nén. Nên để trong thư mục riêng, ví dụ D:\\QuanLyHoaDon.</p>";
-    const lai = "<div class=\"lai\"><a href=\"" + k.exe + "\">Tải lại file exe</a><a href=\"" + k.zip + "\">Tải lại file zip</a></div>";
-    if (loai === "ca") mo("Đang tải 2 file", "<p>Bản " + ten(k.version) + ": <b>" + exe + "</b> và <b>" + zip + "</b>. Trình duyệt hỏi cho phép tải nhiều file thì bấm <b>Cho phép</b>.</p>" + goi + lai);
-    else if (loai === "exe") mo("Đang tải file exe", "<p><b>" + exe + "</b> (bản " + ten(k.version) + ").</p>" + goi + lai);
-    else mo("Đang tải file zip", "<p><b>" + zip + "</b> (bản " + ten(k.version) + "). Chuột phải file zip › <b>Extract All</b>, rồi bấm đúp file <b>" + exe + "</b> vừa giải nén.</p>" + lai);
+    tai(k.zip);
+    mo("Đang tải file zip", "<p><b>" + zip + "</b> (bản " + ten(k.version) + ").</p><ol class=\"buoc\"><li>Mở thư mục Tải xuống, chuột phải file <b>" + zip + "</b> › <b>Extract All</b> (Giải nén tất cả).</li><li>Mở thư mục vừa giải nén, bấm đúp <b>" + exe + "</b>.</li><li>Nên để thư mục ở chỗ riêng, ví dụ D:\\QuanLyHoaDon, không để trên Desktop.</li></ol><p class=\"goi\">Trình duyệt chặn tải thì mở danh sách tải xuống, chọn <b>Keep</b> (Giữ lại). Windows hiện \"Windows protected your PC\" thì bấm <b>More info</b> › <b>Run anyway</b>.</p><div class=\"lai\"><a href=\"" + k.zip + "\">Tải lại file zip</a></div>");
   });
 }
 </script>
