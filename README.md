@@ -4,6 +4,10 @@
 
 Bạn chỉ cần tải một file `QuanLyHoaDon-3.5.2.exe` rồi bấm đúp để mở. Không cần giải nén, không cần cài đặt.
 
+**Máy không cho tải file .exe** (máy công ty, trình duyệt chặn): **[tải bản zip](https://github.com/athelen-nqtp/quan-ly-hoa-don-update/releases/latest/download/QuanLyHoaDon-3.5.2.zip)**, chuột phải vào file zip › **Extract All** (Giải nén tất cả), rồi bấm đúp file `QuanLyHoaDon-3.5.2.exe` vừa giải nén ra. File exe trong zip giống hệt file exe tải trực tiếp, cùng mã SHA-256 ghi bên dưới.
+
+**Giới thiệu app:** xem trang trình chiếu [Quản lý hóa đơn làm được gì](https://athelen-nqtp.github.io/quan-ly-hoa-don-update/gioi-thieu/).
+
 ## Khi tải về bị cảnh báo
 
 App miễn phí, do cá nhân phát triển, và **chưa mua chữ ký số thương mại**. Vì vậy Windows và trình duyệt ghi "Publisher: Unknown" và cảnh báo file "không phổ biến". Đây là cảnh báo chung cho mọi phần mềm chưa ký số, **không phải phát hiện virus**.
