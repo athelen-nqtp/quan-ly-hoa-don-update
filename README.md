@@ -1,12 +1,19 @@
 # Quản lý hóa đơn: tải và sử dụng
 
-**[Tải bản mới nhất (3.5.2)](https://github.com/athelen-nqtp/quan-ly-hoa-don-update/releases/latest/download/QuanLyHoaDon-3.5.2.exe)**
+**[Tải bản mới nhất (3.6.0) — file zip](https://github.com/athelen-nqtp/quan-ly-hoa-don-update/releases/latest/download/QuanLyHoaDon-3.6.0.zip)**
 
-Bạn chỉ cần tải một file `QuanLyHoaDon-3.5.2.exe` rồi bấm đúp để mở. Không cần giải nén, không cần cài đặt.
+App chỉ phát hành **một file zip**. Cách dùng, 3 bước:
+1. Tải file `QuanLyHoaDon-3.6.0.zip`.
+2. Chuột phải file zip › **Extract All** (Giải nén tất cả). Nên giải nén vào thư mục riêng, ví dụ `D:\QuanLyHoaDon`, không để trên Desktop.
+3. Mở thư mục vừa giải nén, bấm đúp file `QuanLyHoaDon-3.6.0.exe`. Không cần cài đặt.
 
-**Máy không cho tải file .exe** (máy công ty, trình duyệt chặn): **[tải bản zip](https://github.com/athelen-nqtp/quan-ly-hoa-don-update/releases/latest/download/QuanLyHoaDon-3.5.2.zip)**, chuột phải vào file zip › **Extract All** (Giải nén tất cả), rồi bấm đúp file `QuanLyHoaDon-3.5.2.exe` vừa giải nén ra. File exe trong zip giống hệt file exe tải trực tiếp, cùng mã SHA-256 ghi bên dưới.
+Đừng bấm đúp file exe ngay trong file zip khi chưa giải nén.
 
-**Giới thiệu app:** xem trang trình chiếu [Quản lý hóa đơn làm được gì](https://athelen-nqtp.github.io/quan-ly-hoa-don-update/gioi-thieu/).
+**Mở lần đầu:** app hiện màn hình **Kích hoạt miễn phí**. Bấm **Kích hoạt miễn phí** là dùng được ngay. App **hoàn toàn miễn phí**: ai thu tiền của bạn để có app này là lừa đảo, hãy báo tác giả ngay trên màn hình kích hoạt. Mạng công ty chặn thì bấm **Kích hoạt bằng điện thoại**, quét mã QR rồi gõ mã 20 ký tự hiện trên điện thoại.
+
+**Chỉ tải app tại trang này.** Bản tải ở nơi khác có thể đã bị sửa; app sẽ báo "Bản không chính thức".
+
+**Giới thiệu app:** xem trang trình chiếu [Quản lý hóa đơn làm được gì](https://quanlyhoadon.alethen.com/).
 
 ## Khi tải về bị cảnh báo
 
@@ -34,16 +41,18 @@ Mỗi máy chỉ phải làm vậy một lần cho mỗi file tải về. Bản 
 - **Quét virus:** tải file lên https://www.virustotal.com, hơn 60 phần mềm diệt virus cùng kiểm tra.
 - **Kiểm tra file đúng của tác giả:** mở PowerShell trong thư mục chứa file và chạy:
   ```
-  Get-FileHash .\QuanLyHoaDon-3.5.2.exe
+  Get-FileHash .\QuanLyHoaDon-3.6.0.zip
+  Get-FileHash .\QuanLyHoaDon-3.6.0.exe
   ```
   Kết quả phải trùng mã SHA-256 sau:
-  `02904c55e886a2543ad96eae5d0a9c8849498340c5618cd284a9171d2ebd3158`
+  - file zip: `faab4cfc8314a7a0f208b86452fbba81d35b5db64038dbf42c076177e6d83cbc`
+  - file exe (sau khi giải nén): `51fab208827efeddf39ca131a1409ceca1733b2325f50baf8bc31bf4ac45e7bd`
 - Trong app, trang **Giới thiệu và an toàn dữ liệu** ghi rõ app kết nối tới đâu và cách tự kiểm tra code.
 - Nếu phần mềm diệt virus chặn hoặc xóa file, hãy quét trên VirusTotal rồi báo tác giả qua trang **Liên hệ** trong app.
 
 ## Sử dụng
-- **Mở app:** bấm đúp file exe. Màn hình chờ hiện vài giây trong lúc app tự giải nén, lần đầu có thể lâu hơn. Nên để file ở chỗ cố định, ví dụ Desktop hoặc `D:\QuanLyHoaDon`.
-- **Dữ liệu:** hóa đơn, tờ khai, tài khoản và cài đặt nằm trên máy bạn, trong `%APPDATA%\quan-ly-hoa-don-local`. Xóa file exe hay tải file mới không làm mất dữ liệu. Mật khẩu cổng thuế được Windows mã hóa.
+- **Mở app:** bấm đúp file exe đã giải nén. Màn hình chờ hiện vài giây trong lúc app chuẩn bị, lần đầu có thể lâu hơn. Nên để thư mục app ở chỗ cố định, ví dụ `D:\QuanLyHoaDon`.
+- **Dữ liệu:** hóa đơn, tờ khai, tài khoản và cài đặt nằm trên máy bạn, trong `%APPDATA%\quan-ly-hoa-don-local`. Xóa file exe hay tải file zip mới không làm mất dữ liệu. Mật khẩu cổng thuế được Windows mã hóa.
 - **Cập nhật:** khi có bản mới, app báo "Có bản mới" ở góc dưới thanh bên. Bấm **Tải và cài**, app tự mở lại bằng bản mới. Có nút quay về bản trước nếu cần.
 - **Cần hỗ trợ:** vào **Liên hệ & góp ý** trong app. Tin nhắn tới thẳng tác giả.
 
