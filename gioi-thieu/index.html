@@ -533,7 +533,7 @@ const TABS = {
       ["Nhật ký", [["Xem nhật ký", "", "Xem nhật ký", "Mọi việc app đã làm, kèm lỗi nếu có. Không ghi mật khẩu, cookie hay mã xác nhận.", ""], ["Xóa nhật ký", "d", "Xóa nhật ký", "Xóa nhật ký trên máy.", ""]]]],
     cols: [], rows: [] },
   "ho-tro": { ch: "Cập nhật & hỗ trợ", t: "Cập nhật, Giới thiệu, Liên hệ", sub: "Nhóm Hỗ trợ cuối thanh bên",
-    bars: [["Cập nhật app", [["Kiểm tra bản mới", "", "Kiểm tra bản mới", "Xem có bản mới không. App cũng tự kiểm tra khi mở.", ""], ["Tải và cài", "p", "Tải và cài", "Tải bản mới, kiểm tra chữ ký số rồi tự mở lại, khoảng nửa phút. Dữ liệu và tài khoản giữ nguyên.", "Đang có việc chạy thì app đợi việc xong mới cài."], ["Xem trang phát hành", "", "Xem trang phát hành", "Mở trang tải file và ghi chú thay đổi của từng bản.", ""], ["Quay về bản trước", "", "Quay về bản trước", "Bản mới có vấn đề thì quay lại bản dùng trước đó.", ""]]],
+    bars: [["Cập nhật app", [["Kiểm tra bản mới", "", "Kiểm tra bản mới", "App tự kiểm tra mỗi lần mở và mỗi giờ. Có bản mới thì phải cập nhật mới dùng tiếp.", ""], ["Tải và cài", "p", "Tải và cài", "Bấm OK: tải bản mới, kiểm tra chữ ký số rồi tự mở lại, khoảng nửa phút. Dữ liệu và tài khoản giữ nguyên.", "Đang có việc chạy thì app đợi việc xong mới cài."], ["Mở trang tải chính thức", "", "Mở trang tải chính thức", "Mở quanlyhoadon.alethen.com để tải file zip bản mới nhất.", ""]]],
       ["Giới thiệu và an toàn dữ liệu", [["Mở vị trí file code", "", "Mở vị trí file code", "Mở nơi chứa code app trên máy để tự kiểm tra app kết nối tới đâu.", ""], ["Ủng hộ tác giả", "", "Ủng hộ tác giả", "Mã VietQR tạo ngay trên máy, tự chọn số tiền và lời nhắn. Bấm Mình đã ủng hộ để tác giả biết.", "Hoàn toàn tự nguyện."]]],
       ["Liên hệ và góp ý", [["Xem trước nhật ký sẽ gửi", "", "Xem trước nhật ký", "Xem chính xác nội dung sẽ gửi trước khi bấm gửi.", ""], ["Gửi cho tác giả", "p", "Gửi cho tác giả", "Gửi góp ý, báo lỗi kèm nhật ký cho tác giả.", "Mất mạng thì tin được giữ lại và gửi khi có mạng."]]]],
     cols: [], rows: [] },
@@ -562,7 +562,7 @@ const STR = [["Bốn loại dữ liệu từ ba cổng thuế, một chỗ", "H�
   ["Lịch tự đồng bộ cho từng công ty", "Đặt giờ một lần, app tự tải khi đang mở hoặc nằm dưới khay."],
   ["Soát lỗi trước khi kê khai", "Người mua sai thông tin, người bán rủi ro, lệch thuế, thiếu hóa đơn, lệch sổ kế toán."],
   ["Xuất Excel ở mọi trang", "Bảng kê, đối chiếu, nghĩa vụ thuế đúng mẫu Cục Thuế, file nhập MISA."],
-  ["Không cài đặt, tự cập nhật an toàn", "Tải một file zip, giải nén là chạy. Bản mới có chữ ký số; có lỗi thì quay về bản trước."],
+  ["Không cài đặt, tự cập nhật an toàn", "Tải một file zip, giải nén là chạy. Có bản mới là app báo cập nhật ngay; bản mới có chữ ký số của tác giả."],
   ["Miễn phí, ai bán là lừa đảo", "Đủ mọi chức năng. Kích hoạt miễn phí một cú bấm. Ủng hộ tác giả là tự nguyện."]];
 $("#str").innerHTML = STR.map(([a, b], i) => "<div class='rv' data-t='" + (400 + i * 600) + "'><b>" + a + "</b><span>" + b + "</span></div>").join("");
 const lock = '<svg width="26" height="26" viewBox="0 0 26 26"><rect x="5" y="11" width="16" height="12" rx="2" fill="var(--teal)"/><path d="M9 11V8a4 4 0 018 0v3" stroke="var(--teal)" stroke-width="2.4" fill="none"/></svg>';
@@ -578,7 +578,7 @@ const FAQ = [["Đăng nhập hoặc đồng bộ bị lỗi, bị treo", "Tắt 
   ["Còn hóa đơn thiếu PDF gốc", "Kho & chứng từ › Xuất DS thiếu PDF gốc, rồi gửi file cho tác giả qua trang Liên hệ."],
   ["Tôi đã trả tiền mua app này", "App miễn phí, bạn đã bị lừa. Đòi lại tiền người bán, và chọn \"Có, tôi đã trả tiền\" ở màn hình kích hoạt để báo tác giả."],
   ["Đổi máy, cài lại Windows, chép app sang máy khác", "App báo cần kích hoạt lại cho máy mới. Bấm kích hoạt, miễn phí, dữ liệu vẫn giữ nguyên."],
-  ["Bản mới bị lỗi", "Cập nhật app › Quay về bản trước, rồi báo tác giả qua trang Liên hệ."]];
+  ["Bản mới bị lỗi", "App tự quay về bản đang chạy tốt và không ép cài lại bản lỗi. Báo tác giả qua trang Liên hệ."]];
 $("#faq").innerHTML = FAQ.map(([a, b], i) => "<div class='rv' data-t='" + (400 + i * 700) + "'><b>" + a + "</b><span>" + b + "</span></div>").join("");
 
 // ---- trình chiếu
