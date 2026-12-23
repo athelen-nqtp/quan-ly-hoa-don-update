@@ -1,17 +1,17 @@
 # Quản lý hóa đơn: tải và sử dụng
 
-**[Tải bản mới nhất (3.6.0) — file zip](https://github.com/athelen-nqtp/quan-ly-hoa-don-update/releases/latest/download/QuanLyHoaDon-3.6.0.zip)**
+**[Tải bản mới nhất (3.6.1) — file zip](https://quanlyhoadon.alethen.com/tai/zip)** · trang chính thức: **[quanlyhoadon.alethen.com](https://quanlyhoadon.alethen.com/)**
 
 App chỉ phát hành **một file zip**. Cách dùng, 3 bước:
-1. Tải file `QuanLyHoaDon-3.6.0.zip`.
+1. Tải file `QuanLyHoaDon-3.6.1.zip`.
 2. Chuột phải file zip › **Extract All** (Giải nén tất cả). Nên giải nén vào thư mục riêng, ví dụ `D:\QuanLyHoaDon`, không để trên Desktop.
-3. Mở thư mục vừa giải nén, bấm đúp file `QuanLyHoaDon-3.6.0.exe`. Không cần cài đặt.
+3. Mở thư mục vừa giải nén, bấm đúp file `QuanLyHoaDon-3.6.1.exe`. Không cần cài đặt.
 
 Đừng bấm đúp file exe ngay trong file zip khi chưa giải nén.
 
 **Mở lần đầu:** app hiện màn hình **Kích hoạt miễn phí**. Bấm **Kích hoạt miễn phí** là dùng được ngay. App **hoàn toàn miễn phí**: ai thu tiền của bạn để có app này là lừa đảo, hãy báo tác giả ngay trên màn hình kích hoạt. Mạng công ty chặn thì bấm **Kích hoạt bằng điện thoại**, quét mã QR rồi gõ mã 20 ký tự hiện trên điện thoại.
 
-**Chỉ tải app tại trang này.** Bản tải ở nơi khác có thể đã bị sửa; app sẽ báo "Bản không chính thức".
+**Chỉ tải app tại [quanlyhoadon.alethen.com](https://quanlyhoadon.alethen.com/).** Bản tải ở nơi khác có thể đã bị sửa; app sẽ báo "Bản không chính thức".
 
 **Giới thiệu app:** xem trang trình chiếu [Quản lý hóa đơn làm được gì](https://quanlyhoadon.alethen.com/).
 
@@ -41,12 +41,12 @@ Mỗi máy chỉ phải làm vậy một lần cho mỗi file tải về. Bản 
 - **Quét virus:** tải file lên https://www.virustotal.com, hơn 60 phần mềm diệt virus cùng kiểm tra.
 - **Kiểm tra file đúng của tác giả:** mở PowerShell trong thư mục chứa file và chạy:
   ```
-  Get-FileHash .\QuanLyHoaDon-3.6.0.zip
-  Get-FileHash .\QuanLyHoaDon-3.6.0.exe
+  Get-FileHash .\QuanLyHoaDon-3.6.1.zip
+  Get-FileHash .\QuanLyHoaDon-3.6.1.exe
   ```
   Kết quả phải trùng mã SHA-256 sau:
-  - file zip: `faab4cfc8314a7a0f208b86452fbba81d35b5db64038dbf42c076177e6d83cbc`
-  - file exe (sau khi giải nén): `51fab208827efeddf39ca131a1409ceca1733b2325f50baf8bc31bf4ac45e7bd`
+  - file zip: `55426e5aabe9d0dc4f9134616dcd5b89d7ab652505add2949306e1a4deec6802`
+  - file exe (sau khi giải nén): `cf3def9a87b2b425654de2a4ac89a23caa64fbd6417ccba09ec7a54c8e036857`
 - Trong app, trang **Giới thiệu và an toàn dữ liệu** ghi rõ app kết nối tới đâu và cách tự kiểm tra code.
 - Nếu phần mềm diệt virus chặn hoặc xóa file, hãy quét trên VirusTotal rồi báo tác giả qua trang **Liên hệ** trong app.
 
