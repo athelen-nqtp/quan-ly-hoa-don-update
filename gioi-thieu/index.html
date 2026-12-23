@@ -107,6 +107,74 @@ h2{font-size:38px;font-weight:700}
   </div>
 </section>
 
+<!-- ===== 3.7.0: Bảo vệ tài khoản thuế ===== -->
+<style>
+#s-bv{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:center}
+#s-bk{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px;align-items:center}
+.bvhot{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:13px;border-radius:6px;padding:3px 9px;margin-bottom:10px}
+.bvw{padding:20px 22px;display:grid;gap:12px;position:relative;min-height:330px}
+.bvw h3{margin:0;font-size:20px}
+.bvdem{display:flex;align-items:baseline;gap:10px;border-radius:12px;padding:14px 16px;background:var(--teal2)}
+.bvdem strong{font-size:44px;line-height:1;color:var(--teal)}
+.bvdem.vang{background:color-mix(in srgb,var(--sun) 30%,transparent)}
+.bvdem.vang strong{color:var(--ink)}
+.bvchan{position:absolute;inset:0;border-radius:inherit;background:var(--paper);padding:20px 22px;display:grid;gap:10px;align-content:start;border:2px solid var(--red)}
+.bvchan h3{color:var(--red)}
+.bvchan .f{border:1px solid var(--line);border-radius:8px;padding:8px 10px;color:var(--mute);font-size:14px}
+.bvsai{background:var(--red2);border-radius:10px;padding:10px 14px;font-size:14px}
+.bvsai b{display:block}
+.bvbuoc{display:grid;gap:6px;font-size:14px}
+.bvbuoc span{display:flex;gap:8px;align-items:flex-start}
+.bvbuoc i{font-style:normal;flex:none;width:22px;height:22px;border-radius:6px;background:var(--teal2);color:var(--teal);display:grid;place-items:center;font-weight:800;font-size:12px}
+.bvmt{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px;margin-top:16px;max-width:40em}
+.bvcach{display:grid;gap:12px;margin-top:18px}
+.bvcach>div{background:var(--paper);border-radius:12px;padding:14px 18px}
+.bvcach b{display:block;font-size:17px;margin-bottom:4px}
+.bvcach span{font-size:14.5px;color:var(--mute)}
+.bvtg{background:var(--teal2);border-radius:12px;padding:14px 18px;font-size:15.5px}
+</style>
+<section class="scene" id="s-bv" data-ch="Bảo vệ tài khoản thuế" data-dur="16000">
+  <div>
+    <span class="bvhot">Mới · không lo bị khóa tài khoản</span>
+    <h2>Bảo vệ tài khoản thuế của bạn</h2>
+    <p class="lead">Mật khẩu cổng hóa đơn có thời hạn; đăng nhập sai nhiều lần thì cổng khóa tài khoản. App canh cả hai việc này thay bạn.</p>
+    <div class="khpath">
+      <div class="rv" data-t="1200"><i>1</i><div><b>Đếm ngược hạn mật khẩu</b><span>App đọc ngày hết hạn trên cổng hóa đơn và hiện số ngày còn lại. Còn 15 ngày thì nhắc ở Tổng quan.</span></div></div>
+      <div class="rv" data-t="3200"><i>2</i><div><b>Còn 7 ngày: bắt đổi mật khẩu</b><span>App tạm dừng doanh nghiệp đó tới khi bạn đổi mật khẩu trên trang thuế và nhập mật khẩu mới. Doanh nghiệp khác vẫn dùng bình thường.</span></div></div>
+      <div class="rv" data-t="5200"><i>3</i><div><b>Sai mật khẩu một lần là dừng</b><span>Cổng báo sai thì app khóa đúng cổng đó, không gửi lại lần hai. Bạn phải tự đăng nhập được trên trang thuế rồi mới nhập lại vào app.</span></div></div>
+    </div>
+  </div>
+  <div class="win bvw rv" data-t="400" aria-label="Mô phỏng: đếm ngược hạn mật khẩu rồi bắt đổi mật khẩu">
+    <h3>Mật khẩu cổng hóa đơn</h3>
+    <div class="bvdem"><strong>42</strong><span>ngày còn lại · hết hạn 03/02/2027</span></div>
+    <div class="bvdem vang rv" data-t="2200"><strong>12</strong><span>ngày còn lại · Tổng quan nhắc nên đổi sớm</span></div>
+    <div class="bvsai rv" data-t="5600"><b>Cổng báo sai mật khẩu</b>App tạm khóa cổng này, xóa mật khẩu đã lưu, không tự đăng nhập lại.</div>
+    <div class="bvchan rv" data-t="8200">
+      <h3>Còn 6 ngày: cần đổi mật khẩu</h3>
+      <div class="bvbuoc">
+        <span><i>1</i>Mở hoadondientu.gdt.gov.vn, đổi mật khẩu. App không đổi thay bạn.</span>
+        <span><i>2</i>Nhập mật khẩu mới vào app để dùng tiếp.</span>
+      </div>
+      <div class="f">Mật khẩu mới cổng hóa đơn</div>
+      <span class="btn p" style="justify-self:start">Đăng nhập bằng mật khẩu mới</span>
+      <span style="font-size:13px;color:var(--mute)">Doanh nghiệp khác vẫn dùng bình thường.</span>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="s-bk" data-ch="Bị khóa tài khoản thuế" data-dur="15000">
+  <div>
+    <h2>Lỡ bị khóa tài khoản thuế thì làm sao?</h2>
+    <p class="lead">Cả hai cách dưới đây đều gửi mật khẩu mới về <b>email đã đăng ký với cơ quan thuế</b>. Hãy kiểm tra email đó còn dùng được ngay từ bây giờ.</p>
+    <div class="bvcach">
+      <div class="rv" data-t="1200"><b>Cách 1: dùng chữ ký số (token)</b><span>Dùng token của doanh nghiệp làm thủ tục lấy lại mật khẩu trên trang thuế; mật khẩu mới gửi về email đã đăng ký.</span></div>
+      <div class="rv" data-t="3000"><b>Cách 2: nộp công văn ở bộ phận một cửa</b><span>Nộp công văn đề nghị cấp lại mật khẩu tại cơ quan thuế quản lý; mật khẩu mới cũng gửi về email đã đăng ký.</span></div>
+    </div>
+    <p class="bvmt rv" data-t="6000"><b>Miễn trừ trách nhiệm:</b> app chỉ gửi đúng mật khẩu bạn nhập lên cổng thuế chính thức và dừng ngay khi cổng báo sai. Việc khóa tài khoản do cổng thuế quyết định theo quy định của cơ quan thuế. Tác giả không chịu trách nhiệm khi tài khoản bị khóa, kể cả trong lúc dùng app. Bạn tự giữ mật khẩu và email đăng ký với cơ quan thuế.</p>
+  </div>
+  <div class="bvtg rv" data-t="4500"><b>Tác giả đã trải qua.</b> Mình từng bị khóa mật khẩu tài khoản thuế và đã lấy lại được bằng cả hai cách này. Vì vậy app được làm để bạn không phải đi lại con đường đó.</div>
+</section>
+
 <!-- ===== Tải về ===== -->
 <style>
 #s-tai{grid-template-rows:auto 1fr;gap:24px}
@@ -378,6 +446,7 @@ a.dl{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;borde
     <div class="rv" data-t="1600"><i>2</i><div><b>Kích hoạt miễn phí, thêm doanh nghiệp, đăng nhập 3 cổng</b><span>Nhớ tắt VPN khi đồng bộ.</span></div></div>
     <div class="rv" data-t="2400"><i>3</i><div><b>Đồng bộ, rồi mở Tổng quan</b><span>App chỉ ra việc cần xử lý.</span></div></div>
   </div>
+  <p class="bvmt rv" data-t="3200">App chỉ đọc dữ liệu trên cổng thuế. Việc khóa tài khoản do cổng thuế quyết định; tác giả không chịu trách nhiệm khi tài khoản bị khóa, kể cả trong lúc dùng app.</p>
 </section>
 
 <!-- ===== mục lục ===== -->
@@ -557,7 +626,7 @@ const STR = [["Bốn loại dữ liệu từ ba cổng thuế, một chỗ", "H�
   ["PDF cho mọi chứng từ", "Ưu tiên PDF gốc; không có thì dựng PDF đúng mẫu, kể cả hóa đơn máy tính tiền, có ô chữ ký số."],
   ["Đối chiếu tờ khai với tiền đã nộp", "5 bước, chỉ tính giấy nộp tiền đã nộp thành công và có số chứng từ."],
   ["Phân tích nghĩa vụ thuế dễ hiểu", "Còn nợ bao nhiêu, khoản nào quá hạn, nộp thừa có thể bù trừ. Quy tắc cố định, không AI."],
-  ["Mã xác nhận tự đọc ngay trên máy", "Không gửi ảnh mã đi đâu. Sai quá 6 lần thì dừng để bảo vệ tài khoản."],
+  ["Chống khóa tài khoản thuế", "Đếm ngược hạn mật khẩu, còn 7 ngày thì bắt đổi; cổng báo sai mật khẩu một lần là dừng, không gửi lại."],
   ["Chạy bền khi khóa máy, rớt mạng", "Khóa máy đi ra ngoài vẫn chạy tiếp; mất mạng thì chờ, có mạng lại thì làm tiếp."],
   ["Lịch tự đồng bộ cho từng công ty", "Đặt giờ một lần, app tự tải khi đang mở hoặc nằm dưới khay."],
   ["Soát lỗi trước khi kê khai", "Người mua sai thông tin, người bán rủi ro, lệch thuế, thiếu hóa đơn, lệch sổ kế toán."],
@@ -574,7 +643,7 @@ $("#shield").innerHTML = SH.map(([a, b], i) => "<div class='rv' data-t='" + (100
 const FAQ = [["Đăng nhập hoặc đồng bộ bị lỗi, bị treo", "Tắt VPN rồi thử lại: app cần IP Việt Nam khi đồng bộ. Xem thanh đáy để biết cổng nào chưa đăng nhập."],
   ["Tải về rồi mở thế nào?", "Bấm Tải file zip, chuột phải file zip › Extract All, rồi bấm đúp file exe trong thư mục vừa giải nén."],
   ["Windows báo Windows protected your PC", "Bấm More info rồi Run anyway. App chưa mua chữ ký số thương mại, không phải virus."],
-  ["Mã xác nhận sai nhiều lần", "App dừng sau 6 lần để bảo vệ tài khoản. Đợi một lúc, bấm Lấy mã, gõ tay nếu cần."],
+  ["Bị khóa tài khoản thuế", "Dùng chữ ký số (token) hoặc nộp công văn ở bộ phận một cửa; mật khẩu mới gửi về email đã đăng ký với thuế."],
   ["Còn hóa đơn thiếu PDF gốc", "Kho & chứng từ › Xuất DS thiếu PDF gốc, rồi gửi file cho tác giả qua trang Liên hệ."],
   ["Tôi đã trả tiền mua app này", "App miễn phí, bạn đã bị lừa. Đòi lại tiền người bán, và chọn \"Có, tôi đã trả tiền\" ở màn hình kích hoạt để báo tác giả."],
   ["Đổi máy, cài lại Windows, chép app sang máy khác", "App báo cần kích hoạt lại cho máy mới. Bấm kích hoạt, miễn phí, dữ liệu vẫn giữ nguyên."],
