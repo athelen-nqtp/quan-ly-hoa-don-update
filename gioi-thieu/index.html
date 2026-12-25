@@ -97,7 +97,13 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"";flex:none;width:11px;height:11px;border:solid var(--dam);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-3px,-3px);transition:transform .15s}
 details[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
 details p{padding:0 40px 22px 0;color:var(--nhat)}
-.cuoi{margin-top:112px;background:var(--hong);padding:84px 0 40px}
+.toa{margin-top:112px;background:#ffc02e;color:#141a47;padding:84px 0}
+.toa .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 72px;align-items:start}
+.toa h2{color:#1b2fae}.toa .y{font-size:20px;margin-top:20px}.toa :focus-visible{outline-color:#1b2fae}
+.toa blockquote{margin:0;background:#fff;border:1.5px solid #1b2fae;padding:22px 24px;font-size:18px;overflow-wrap:anywhere}
+.toa .nut{background:#1b2fae;color:#fff}.toa .nut.vien{background:none;color:#1b2fae;box-shadow:inset 0 0 0 2px #1b2fae}
+.toa .cta{gap:12px;margin-top:16px}.toa .nho{font-size:15px;margin-top:18px}
+.cuoi{background:var(--hong);padding:84px 0 40px}
 .cuoi h2{color:var(--dam);font-size:clamp(38px,6vw,72px)}
 .cuoi .cta{margin-top:30px;gap:12px}
 footer{margin-top:76px;font-size:15px;max-width:52em}footer p+p{margin-top:8px}
@@ -116,7 +122,7 @@ dialog h2{font-size:28px}dialog p,dialog ol{margin:14px 0}dialog ol{padding-left
  .phan{padding-top:72px}
  .t td{font-size:16px;padding:15px 12px 15px 0}.t th{font-size:16px;padding-right:12px}.t th+th,.t td+td{padding-left:14px}
  .buoc{grid-template-columns:1fr;gap:24px}.buoc li{display:grid;grid-template-columns:54px 1fr;column-gap:6px}.buoc li::before{font-size:52px;grid-row:1/3;margin:0}
- .muc,.cuoi{margin-top:80px;padding-block:60px}.cuoi{padding-bottom:32px}.muc .w,.hoi{grid-template-columns:1fr}
+ .toa .w{grid-template-columns:1fr}.toa .nut{width:100%}.toa .y{font-size:18px}.toa blockquote{padding:18px 16px;font-size:17px}.muc,.toa{margin-top:80px;padding-block:60px}.cuoi{padding-block:60px}.cuoi{padding-bottom:32px}.muc .w,.hoi{grid-template-columns:1fr}
  details p{padding-right:0}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -164,6 +170,12 @@ dialog h2{font-size:28px}dialog p,dialog ol{margin:14px 0}dialog ol{padding-left
 
 <section class="phan" id="huong-dan"><div class="w"><h2>Hướng dẫn cho kế toán</h2><ul class="bai"><li><a href="/tai-hoa-don-dien-tu-hang-loat">Cách tải hóa đơn điện tử hàng loạt từ trang thuế</a></li><li><a href="/xuat-pdf-hoa-don-hang-loat">Xuất PDF hóa đơn điện tử hàng loạt</a></li><li><a href="/tai-to-khai-thue-da-nop">Tải tờ khai thuế đã nộp hàng loạt</a></li><li><a href="/tai-giay-nop-tien-thue-dien-tu">Tra cứu, tải giấy nộp tiền thuế hàng loạt</a></li><li><a href="/tra-cuu-nghia-vu-thue">Tra cứu nghĩa vụ thuế doanh nghiệp</a></li><li><a href="/in-to-khai-giay-nop-tien-pdf">Cách in tờ khai, giấy nộp tiền ra PDF hàng loạt</a></li><li><a href="/bi-khoa-tai-khoan-thue">Bị khóa tài khoản thuế thì làm sao</a></li></ul></div></section>
 
+<section class="toa" id="chia-se"><div class="w"><div><h2>Miễn phí, chia&nbsp;sẻ và lan&nbsp;tỏa</h2>
+ <p class="y">App miễn phí với đủ mọi chức năng. Thấy có ích thì gửi cho một kế toán khác đang phải tải hóa đơn bằng tay.</p>
+ <p class="nho">Hãy gửi link trang này thay vì gửi file, để người nhận luôn có đúng bản gốc mới nhất. Ai bán app này là lừa đảo.</p></div>
+ <div><blockquote id="loiMoi">Giới thiệu bạn app Quản lý hóa đơn cho kế toán: tải hàng loạt hóa đơn, tờ khai, giấy nộp tiền về máy, xuất PDF cả kỳ. Chạy trên Windows, miễn phí. Tải ở https://quanlyhoadon.alethen.com/</blockquote>
+ <div class="cta"><button class="nut" id="chep" type="button">Chép lời nhắn</button><a class="nut vien" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fquanlyhoadon.alethen.com%2F" target="_blank" rel="noopener">Chia sẻ lên Facebook</a></div></div></div></section>
+
 <section class="cuoi"><div class="w"><h2>Thử với một công ty trước</h2>
  <div class="cta"><a class="nut mt" data-tai href="/tai/zip">Tải app miễn phí</a><button class="nut dt" data-gui type="button">Gửi link sang máy tính</button><button class="nut vien mt" data-gui type="button">Gửi cho đồng nghiệp</button></div>
  <footer><p>Tác giả: Phú Ngô. Góp ý, báo lỗi ở <a href="https://www.facebook.com/quanlyhoadon.alethen">Trang Facebook của app</a>.</p><p>App không thuộc cơ quan thuế. Việc khóa tài khoản do cổng thuế quyết định; tác giả không chịu trách nhiệm khi tài khoản bị khóa, kể cả trong lúc dùng app.</p></footer></div></section>
@@ -181,6 +193,8 @@ nut.onclick=async()=>{nut.disabled=true;$("#kq").style.visibility="hidden";o.for
  for(let t=0;t<12;t++){nut.textContent="Đang tải tháng "+(t+1);o.filter(x=>+x.dataset.c===t).forEach(x=>x.classList.remove("trong"));await nghi(150)}
  $("#kq").style.visibility="";nut.textContent="Đồng bộ thử";nut.disabled=false};
 const mo=(t,h)=>{$("#tde").textContent=t;$("#nd").innerHTML=h;if(!hop.open)hop.showModal()};
+$("#chep").onclick=async()=>{let ok=false;try{await navigator.clipboard.writeText($("#loiMoi").textContent);ok=true}catch{const s=getSelection();s.removeAllRanges();s.selectAllChildren($("#loiMoi"))}
+ const n=$("#chep");n.textContent=ok?"Đã chép, dán vào Zalo nhé":"Đã bôi đen, bạn bấm chép";setTimeout(()=>n.textContent="Chép lời nhắn",3000)};
 $("#dong").onclick=()=>hop.close();
 hop.addEventListener("click",e=>{if(e.target===hop)hop.close()});
 const ten=s=>String(s).replace(/[^\w.\-]/g,"");
