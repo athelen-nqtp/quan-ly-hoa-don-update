@@ -70,6 +70,8 @@ p{margin:0}a{color:inherit}
 .kq li{display:flex;gap:10px;align-items:baseline}.kq li::before{content:"";flex:none;width:13px;height:13px;border-radius:2px;background:var(--m);transform:translateY(1px)}
 
 .phan{padding:104px 0 0}
+.man{display:block;width:100%;height:auto;margin-top:34px;border:1.5px solid var(--dam)}.chu{font-size:15px;color:var(--nhat);margin-top:8px}
+.bai{list-style:none;margin:26px 0 0;padding:0;border-top:3px solid var(--dam)}.bai a{display:flex;align-items:center;min-height:64px;padding:12px 0;border-bottom:1px solid var(--ke);font-size:20px;font-weight:600;line-height:1.35;color:var(--dam);text-underline-offset:4px}
 /* Tài khoản chữ T */
 .t{border-collapse:collapse;width:100%;margin-top:34px}
 .t th{font-size:18px;text-align:left;padding:0 28px 12px 0;border-bottom:3px solid var(--dam);width:50%}
@@ -141,6 +143,8 @@ dialog h2{font-size:28px}dialog p,dialog ol{margin:14px 0}dialog ol{padding-left
  <tr><td>So hóa đơn với sổ bằng mắt</td><td>Có danh sách hóa đơn sổ chưa ghi</td></tr>
  <tr><td>Nhớ hạn mật khẩu của từng công ty</td><td>App nhắc trước 15 ngày</td></tr></tbody></table></div></section>
 
+<section class="phan"><div class="w"><h2>Mở app là thấy còn thiếu gì</h2><a href="/anh-app-tong-quan.webp"><img class="man" src="/anh-app-tong-quan.webp" width="1134" height="714" loading="lazy" alt="Trang Tổng quan của app Quản lý hóa đơn: lịch 12 tháng cho hóa đơn, tờ khai và danh sách việc cần xử lý"></a><p class="chu">Màn hình app thật, dữ liệu ví dụ.</p></div></section>
+
 <section class="phan"><div class="w"><h2>Ba bước là dùng được</h2>
  <ol class="buoc"><li><h3>Tải và giải nén</h3><p>Chuột phải file zip, chọn Extract All, bấm đúp file exe.</p></li><li><h3>Thêm công ty</h3><p>Kích hoạt miễn phí, nhập mã số thuế, đăng nhập cổng thuế.</p></li><li><h3>Bấm Đồng bộ</h3><p>Nhớ tắt VPN trước, cổng thuế cần kết nối từ Việt Nam.</p></li></ol>
  <p class="luu"><b>Windows cảnh báo khi mở?</b> App chưa mua chữ ký số thương mại. Chắc chắn bạn tải từ trang này, rồi bấm More info, chọn Run anyway.</p></div></section>
@@ -151,10 +155,12 @@ dialog h2{font-size:28px}dialog p,dialog ol{margin:14px 0}dialog ol{padding-left
 <section class="phan"><div class="w hoi"><h2>Kế toán hay hỏi</h2><div>
  <details open><summary>Miễn phí thật không?</summary><p>Thật, đủ mọi chức năng. Ủng hộ tác giả là tự nguyện. Ai bán app này là lừa đảo.</p></details>
  <details><summary>Có tải được PDF gốc của mọi hóa đơn không?</summary><p>Chưa phải tất cả, tùy nhà cung cấp hóa đơn. Tờ nào chưa lấy được, app dựng PDF từ dữ liệu và ghi vào danh sách còn thiếu.</p></details>
- <details><summary>Bị khóa tài khoản thuế thì làm sao?</summary><p>Dùng chữ ký số lấy lại mật khẩu trên trang thuế, hoặc nộp công văn ở bộ phận một cửa. Mật khẩu mới gửi về email đã đăng ký với cơ quan thuế.</p></details>
+ <details><summary>Bị khóa tài khoản thuế thì làm sao?</summary><p>Cổng hóa đơn gửi mật khẩu mới về email đã đăng ký. Thuế điện tử thì đặt lại bằng chữ ký số. Xem <a href="/bi-khoa-tai-khoan-thue">cách làm từng cổng</a>.</p></details>
  <details><summary>Đăng nhập lỗi hoặc đồng bộ bị treo?</summary><p>Tắt VPN rồi thử lại. Thanh dưới cùng của app cho biết cổng nào chưa đăng nhập.</p></details>
  <details><summary>Dùng trên Mac hay điện thoại được không?</summary><p>Chưa. App chỉ chạy trên máy tính Windows.</p></details>
  <details><summary>Đổi máy có mất dữ liệu không?</summary><p>Dữ liệu nằm trong thư mục trên máy cũ, bạn chép sang máy mới. Kích hoạt lại vẫn miễn phí.</p></details></div></div></section>
+
+<section class="phan"><div class="w"><h2>Hướng dẫn cho kế toán</h2><ul class="bai"><li><a href="/tai-hoa-don-dien-tu-hang-loat">Tải hóa đơn điện tử hàng loạt từ trang thuế</a></li><li><a href="/bi-khoa-tai-khoan-thue">Bị khóa tài khoản thuế thì làm sao</a></li><li><a href="/in-to-khai-giay-nop-tien-pdf">In tờ khai, giấy nộp tiền ra PDF hàng loạt</a></li></ul></div></section>
 
 <section class="cuoi"><div class="w"><h2>Thử với một công ty trước</h2>
  <div class="cta"><a class="nut mt" data-tai href="/tai/zip">Tải app miễn phí</a><button class="nut dt" data-gui type="button">Gửi link sang máy tính</button><button class="nut vien mt" data-gui type="button">Gửi cho đồng nghiệp</button></div>
