@@ -1,11 +1,11 @@
 # Quản lý hóa đơn: tải và sử dụng
 
-**[Tải bản mới nhất (3.7.1) — file zip](https://quanlyhoadon.alethen.com/tai/zip)** · trang chính thức: **[quanlyhoadon.alethen.com](https://quanlyhoadon.alethen.com/)**
+**[Tải bản mới nhất (3.8.0) — file zip](https://quanlyhoadon.alethen.com/tai/zip)** · trang chính thức: **[quanlyhoadon.alethen.com](https://quanlyhoadon.alethen.com/)**
 
 App chỉ phát hành **một file zip**. Cách dùng, 3 bước:
-1. Tải file `QuanLyHoaDon-3.7.1.zip`.
+1. Tải file `QuanLyHoaDon-3.8.0.zip`.
 2. Chuột phải file zip › **Extract All** (Giải nén tất cả). Nên giải nén vào thư mục riêng, ví dụ `D:\QuanLyHoaDon`, không để trên Desktop.
-3. Mở thư mục vừa giải nén, bấm đúp file `QuanLyHoaDon-3.7.1.exe`. Không cần cài đặt.
+3. Mở thư mục vừa giải nén, bấm đúp file `QuanLyHoaDon-3.8.0.exe`. Không cần cài đặt.
 
 Đừng bấm đúp file exe ngay trong file zip khi chưa giải nén.
 
@@ -41,12 +41,12 @@ Mỗi máy chỉ phải làm vậy một lần cho mỗi file tải về. Bản 
 - **Quét virus:** tải file lên https://www.virustotal.com, hơn 60 phần mềm diệt virus cùng kiểm tra.
 - **Kiểm tra file đúng của tác giả:** mở PowerShell trong thư mục chứa file và chạy:
   ```
-  Get-FileHash .\QuanLyHoaDon-3.7.1.zip
-  Get-FileHash .\QuanLyHoaDon-3.7.1.exe
+  Get-FileHash .\QuanLyHoaDon-3.8.0.zip
+  Get-FileHash .\QuanLyHoaDon-3.8.0.exe
   ```
   Kết quả phải trùng mã SHA-256 sau:
-  - file zip: `1f831d6d6ea530697f25248c8ac9c4bcabf0a16817c4befe6d150a88299c8143`
-  - file exe (sau khi giải nén): `0433ff0c1188b1f8a9148a8a6ee71abfac1bf8cd0b588b97e12edc8b7461385d`
+  - file zip: `abb5a4d423d1fde23f3fa309fa648110ba129243cb937a5fdfad97cd02ea3668`
+  - file exe (sau khi giải nén): `8c159705adefdf97516d4e09a5ff7494e3b1fe5f6a599b3c963d79e2acb07175`
 - Trong app, trang **Giới thiệu và an toàn dữ liệu** ghi rõ app kết nối tới đâu và cách tự kiểm tra code.
 - Nếu phần mềm diệt virus chặn hoặc xóa file, hãy quét trên VirusTotal rồi báo tác giả qua trang **Liên hệ** trong app.
 
