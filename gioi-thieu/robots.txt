@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://quanlyhoadon.alethen.com/sitemap.xml
